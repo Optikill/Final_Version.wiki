@@ -8,3 +8,6 @@ Modules to install:
 ## How to use the package
 
 ### Create a resource
+`new_resource` function allows to create a simple resource.
+> hgjhgjhgj
+> ipip
