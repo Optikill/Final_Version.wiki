@@ -5,4 +5,6 @@ Modules to install:
 * Numpy : `python -m pip install numpy`
 * Scipy : `python -m pip install scipy`
 
-## Module installation
+## How to use the package
+
+### Create a resource
