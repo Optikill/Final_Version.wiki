@@ -1,1 +1,4 @@
-# Welcome to the Final_Version wiki!
+# Modules required for module operation
+* simpy
+* numpy
+* scipy
